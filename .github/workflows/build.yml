@@ -49,7 +49,7 @@ jobs:
           title: "Release ${{ env.DATE }}"
 
       - name: Send Discord notification
-        uses: sarisia/actions-status-discord@33dfe58bd6a779c49926a82a2c008bab1ca733ee # v1
+        uses: sarisia/actions-status-discord@74e2ad0c4e57ca8b9ba6aee75d5a7841497bbb87 # v1
         if: always()
         with:
           title: "Build image on ${{ github.repository }}: ${{ github.workflow }}"
